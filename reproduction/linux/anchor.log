@@ -1,0 +1,10 @@
+UTC start: 2026-12-28T14:30:37.360825+00:00
+Command: python3 -u anchor.py imported
+Expanded comparison: 500 steps from each end, q padding 0.0002, v padding 0.002
+Forward half, q and v error bounds in units of 1e-6: 75 722
+Backward half, q and v error bounds in units of 1e-6: 55 630
+BHH:45 padded tubes: syzygies 23232323 first crossing up, winding [-2, -2, 2]
+Chart x = q2-q1, w = (q3-q1)/x. Braid z^-2 a^4.
+
+UTC end: 2026-12-28T14:30:56.011841+00:00
+Exit status: 0

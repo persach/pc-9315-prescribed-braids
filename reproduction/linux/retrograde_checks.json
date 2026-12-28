@@ -1,0 +1,142 @@
+{
+  "utc": "2026-12-28T14:28:24.490723+00:00",
+  "python": "3.12.16 (main, Dec  8 2026, 22:30:23) [Clang 23.1.3 ]",
+  "checks": {
+    "lambda < 0.52, cubed": {
+      "lhs": "1000003000003000001/7259237481503259252",
+      "relation": "<",
+      "rhs": "2197/15625",
+      "passed": true
+    },
+    "J bound < 1.093": {
+      "lhs": "1993/1824",
+      "relation": "<",
+      "rhs": "1093/1000",
+      "passed": true
+    },
+    "inner coefficient < 1.146, cubed": {
+      "lhs": "1000007000021000035000035000021000007000001/666666000000000000000000000000000000000000",
+      "relation": "<",
+      "rhs": "188132517/125000000",
+      "passed": true
+    },
+    "outer coefficient < 2.125": {
+      "lhs": "531001062000531/250000000000000",
+      "relation": "<",
+      "rhs": "17/8",
+      "passed": true
+    },
+    "majorant increasing on entire interval, cubed": {
+      "lhs": "34391/8192",
+      "relation": ">",
+      "rhs": "1693192653/2000000000",
+      "passed": true
+    },
+    "(7/16)^(2/3) < .577, cubed": {
+      "lhs": "49/256",
+      "relation": "<",
+      "rhs": "192100033/1000000000",
+      "passed": true
+    },
+    "(9/16)^(2/3) < .682, cubed": {
+      "lhs": "81/256",
+      "relation": "<",
+      "rhs": "39651821/125000000",
+      "passed": true
+    },
+    "trial action < 2.111": {
+      "lhs": "527623/250000",
+      "relation": "<",
+      "rhs": "2111/1000",
+      "passed": true
+    },
+    "mass product > .99999": {
+      "lhs": "999998000001/1000000000000",
+      "relation": ">",
+      "rhs": "99999/100000",
+      "passed": true
+    },
+    "(7/16)^(2/3) > .576, cubed": {
+      "lhs": "49/256",
+      "relation": ">",
+      "rhs": "373248/1953125",
+      "passed": true
+    },
+    "collision action > 2.15": {
+      "lhs": "26899731/12500000",
+      "relation": ">",
+      "rhs": "43/20",
+      "passed": true
+    },
+    "example -23/147 lies inside interval": {
+      "lhs": "2390242609/40407052320768",
+      "relation": "<",
+      "rhs": "1/16384",
+      "passed": true
+    },
+    "gcd reduction at -23/147": {
+      "lhs": "1",
+      "relation": "==",
+      "rhs": "1",
+      "passed": true
+    },
+    "example -18/115 lies inside interval": {
+      "lhs": "47/31610959298560",
+      "relation": "<",
+      "rhs": "1/16384",
+      "passed": true
+    },
+    "gcd reduction at -18/115": {
+      "lhs": "4",
+      "relation": "==",
+      "rhs": "4",
+      "passed": true
+    },
+    "base angle discrepancy < 2^-39": {
+      "lhs": "47/31610959298560",
+      "relation": "<",
+      "rhs": "1/549755813888",
+      "passed": true
+    },
+    "sequence j>=2 inside interval using uniform worst bound": {
+      "lhs": "274877920169/7270520638668800",
+      "relation": "<",
+      "rhs": "1/16384",
+      "passed": true
+    }
+  },
+  "exact_trial_upper": "527623/250000",
+  "exact_collision_lower": "26899731/12500000",
+  "exact_gap": "518581/12500000",
+  "examples": [
+    {
+      "k": -23,
+      "n": 147,
+      "s": "317/588",
+      "cycles": 588,
+      "least_free_exponent": 588,
+      "least_central_exponent": -317,
+      "repeats_for_displayed_class": 1,
+      "least_pair_windings": [
+        -317,
+        -317,
+        271
+      ]
+    },
+    {
+      "k": -18,
+      "n": 115,
+      "s": "62/115",
+      "cycles": 115,
+      "least_free_exponent": 115,
+      "least_central_exponent": -62,
+      "repeats_for_displayed_class": 4,
+      "least_pair_windings": [
+        -62,
+        -62,
+        53
+      ]
+    }
+  ],
+  "sequence_argument": "n=115^2*j; k=1-18*115*j is odd. Every prime dividing n divides 115*j, while k=1 mod 115*j. Therefore gcd(n,k)=1 for every integer j>=2."
+}

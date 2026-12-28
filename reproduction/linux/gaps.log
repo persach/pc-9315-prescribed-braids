@@ -1,0 +1,8 @@
+UTC start: 2026-12-28T14:30:37.359062+00:00
+Command: python3 -u gaps.py imported
+shift: 7 maps, smallest lower bound at k=4, at least 0.03188115509692178
+reflection: 8 maps, smallest lower bound at k=6, at least 0.02593079904908845
+P: shift separation > 0.03188, reflection separation > 0.0259
+
+UTC end: 2026-12-28T14:30:37.420438+00:00
+Exit status: 0
